@@ -1,0 +1,22 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.jupyter/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+*.pt 
+*.png
+*.json
+models/
+assignments/final_project/cnn_impl/models/
+
+# macOS system files
+.DS_Store
+.DS_Store?
